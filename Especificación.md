@@ -276,6 +276,16 @@ function aleatorio(min,max){
 
 ### Limitaciones
 
+**Sentencia precedida de tabulacion `\t+{sentencia}\n`:
+
+El nivel de tabulación solo puede ser 0 o un nivel mayor o igual a la linea anterior
+
+Si es un nivel mayor debe estar abierto algun tipo de bloque
+
+Solo en el caso del objeto literal se limitan las sentencias posibles dentro del bloque a declaraciones de variables
+
+
+**Otras**
 1. No puede definirse variables vacías `definir @algo` o equivalentes `null` (`definir @algo = null`), `undefined` (`definir @algo = undefined`), etc...
 2. Solo pueden usarse comillas dobles y simples para trabajar con cadenas de texto, [Template Strings](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/template_strings) no esta soportado.
 3. Solo se soportan los comentarios de este tipo (`//`), no se soporta ningún otro tipo (`#`) o multilinea (`/* */`)
