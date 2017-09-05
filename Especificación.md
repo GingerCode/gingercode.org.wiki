@@ -256,7 +256,7 @@ numero1 = 5;
 
 Todos los operadores lógicos pueden ir en su forma simbólica como en lenguaje natural, todos siguen la misma regla:
 
-La definición es así ``:
+La definición es así:
 ```gingercode
 definir @numero1 = 1
 definir @numero2 = 2
@@ -324,6 +324,56 @@ condicion = numero1 <= numero2;
 
 Los operadores matemáticos se usaran preferentemente en su forma simbólica, pero podrán ser:
 
+La definición es así:
+```gingercode
+definir @numero1 = 1
+definir @numero2 = 2
+// Suma
+@resultado = @numero1 + @numero2
+@resultado = @numero1 mas @numero2
+@resultado = "un texto con el número" + @numero1 + "se juntan!"
+@resultado = "un texto con el número" mas @numero1 mas "se juntan!"
+// Resta
+@resultado = @numero1 - @numero2
+@resultado = @numero1 menos @numero2
+// Multiplicación
+@resultado = @numero1 * @numero2
+@resultado = @numero1 por @numero2
+@resultado = @numero1 multiplicado por @numero2
+// División
+@resultado = @numero1 / @numero2
+@resultado = @numero1 dividido @numero2
+@resultado = @numero1 dividido entre @numero2
+// Resto/Módulo
+@resultado = @numero1 % @numero2
+@resultado = @numero1 resto @numero2
+@resultado = @numero1 resto entre @numero2
+```
+En js se traduce como:
+```javascript
+var numero1 = 1;
+var numero2 = 2;
+// Suma
+resultado = numero1 + numero2;
+resultado = numero1 + numero2;
+resultado = "un texto con el número" + numero1 + "se juntan!";
+resultado = "un texto con el número" + numero1 + "se juntan!";
+// Resta
+resultado = numero1 - numero2;
+resultado = numero1 - numero2;
+// Multiplicación
+resultado = numero1 * numero2;
+resultado = numero1 * numero2;
+resultado = numero1 * numero2;
+// División
+resultado = numero1 / numero2;
+resultado = numero1 / numero2;
+resultado = numero1 / numero2;
+// Resto/Módulo
+resultado = numero1 % numero2;
+resultado = numero1 % numero2;
+resultado = numero1 % numero2;
+```
 
 
 ### Rutina de expresiones
