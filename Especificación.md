@@ -8,9 +8,33 @@
 
 ## El pseudolenguaje en detalle
 
+***
+
 ### Sentencias
 
 #### Definición
+
+**Variable**
+
+La definición es así:
+```gingercode
+definir @numero1 = 1
+```
+En js se traduce como:
+```javascript
+var numero1 = 1;
+```
+
+**Variable**
+
+La definición es así:
+```gingercode
+definir @numero1 = 1
+```
+En js se traduce como:
+```javascript
+var numero1 = 1;
+```
 
 #### Condicionales
 
@@ -18,11 +42,17 @@
 
 #### Funciones
 
+
+***
+
 ### Operadores
 
 #### Lógicos
 
 #### Matemáticos
+
+
+***
 
 ### Rutina de expresiones
 
@@ -30,6 +60,14 @@
 - **Operadores:** Todos los lógicos y matemáticos
 
 Una expresión consiste en la sucesión de operandos y operadores o un solo operando, o una llamada a procedimiento/función
+
+
+
+***
+
+### Limitaciones
+
+1. No puede definirse variables vacías `definir @algo` o equivalentes `null` (`definir @algo = null`), `undefined` (`definir @algo = undefined`), etc...
 
 
 ```gingercode
