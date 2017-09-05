@@ -1,3 +1,14 @@
+# GingerCode especificación
+
+### Versión actual
+
+- **Current version: 0.0.1-draft**
+- **[Wiki](https://github.com/GingerCode/gingercode.org/wiki/Especificación)**
+- **[Open Discussions](https://github.com/GingerCode/gingercode.org/issues?q=label%3Aespecificacion)**
+
+## Definición
+
+```gingercode
 Las sentencias pueden ser:
 	[definir] @numero = {expresion}\n                                        // define una variable con su valor, se trataran todas como globales
 	[definir] @persona\n                                                     // define un objeto literal, inicia un bloque
@@ -34,3 +45,4 @@ Rutina de expresiones:
 	Operandos: Una variable, una propiedad, un numero o un string (@aZ|@aZ@aZ|-?0-9|""|'') 
 	Operadores: Todos los logicos y matematicos
 	Una expresion consiste en la sucesion de operandos y operadores o un solo operando, o una llamada a procedimiento/funcion
+```
