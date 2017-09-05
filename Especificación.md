@@ -77,6 +77,61 @@ trabajador = {
 
 #### Condicionales
 
+**If (si...)**
+
+La definición es así `si {expresion}\n`:
+```gingercode
+si 1 > 0
+	mostrar "A"
+```
+En js se traduce como:
+```javascript
+if(1 > 0){
+	console.log("A");
+}
+```
+
+**else (si no...)**
+
+La definición es así `si no\n` y lógicamente debe ser precedida por una sentencia tipo `if`:
+```gingercode
+si 1 < 0
+	mostrar "A"
+si no
+	mostrar "C"
+```
+En js se traduce como:
+```javascript
+if(1 < 0){
+	console.log("A");
+} else {
+	console.log("C");
+}
+```
+
+**else if (pero si...)**
+
+La definición es así `pero si {expresion}\n` y lógicamente debe ser precedida por una sentencia tipo `if` y no necesariamente seguida de una expresión de tipo `else`:
+```gingercode
+si 1 > 0
+	mostrar "A"
+pero si 1<0
+	mostrar "B"
+si no
+	mostrar "C"
+
+```
+En js se traduce como:
+```javascript
+if(1 > 0){
+	console.log("A");
+} else if(1<0){
+	console.log("B");
+} else {
+	console.log("C");
+}
+```
+
 #### Bucles
 
 #### Funciones
