@@ -175,7 +175,7 @@ Una expresión consiste en la sucesión de operandos y operadores o un solo oper
 
 ### Utilidades
 
-**mostrar al usuario**
+**Mostrar al usuario**
 
 Actual igual que un [console.log()](https://developer.mozilla.org/es/docs/Web/API/Console/log)
 
@@ -187,7 +187,7 @@ En js se traduce como:
 console.log("hola mundo");
 ```
 
-**Prompt, solicitar información al usuario**
+**Pedir información al usuario**
 
 Actual igual que un [prompt()](https://www.w3schools.com/jsref/met_win_prompt.asp)
 
@@ -199,8 +199,7 @@ En js se traduce como:
 var nombre = window.prompt('nombre');
 ```
 
-
-**aleatorio, y otras extensiones...**
+**Aleatorio, y otras extensiones...**
 
 GingerCode puede extenderse fácilmente con funciones precargadas que facilitan la comprensión tecnica y reducen la barrera de entrada a ejercicios más avanzados. Veamos el siguiente ejemplo...
 La definición es así:
