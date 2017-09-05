@@ -110,7 +110,7 @@ numero1 = 5;
 
 ### Rutina de expresiones
 
-- **Operandos:** Una variable, una propiedad, un numero o un string (@aZ|@aZ@aZ|-?0-9|""|'') 
+- **Operandos:** Una variable, una propiedad, un numero o un string (`@aZ|@aZ@aZ|-?0-9|""|''`) 
 - **Operadores:** Todos los lógicos y matemáticos
 
 Una expresión consiste en la sucesión de operandos y operadores o un solo operando, o una llamada a procedimiento/función
