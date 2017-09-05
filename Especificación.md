@@ -189,8 +189,6 @@ for(cosa in lista){
 #### Funciones
 
 
-***
-
 ### Asiganciones
 
 **Asignar valor a variable**
@@ -204,7 +202,6 @@ En js se traduce como:
 numero1 = 5;
 ```
 
-***
 
 ### Operadores
 
@@ -213,7 +210,6 @@ numero1 = 5;
 #### Matemáticos
 
 
-***
 
 ### Rutina de expresiones
 
@@ -222,8 +218,6 @@ numero1 = 5;
 
 Una expresión consiste en la sucesión de operandos y operadores o un solo operando, o una llamada a procedimiento/función
 
-
-***
 
 ### Utilidades
 
@@ -270,9 +264,6 @@ function aleatorio(min,max){
 	return Math.floor(Math.random() * (max - min + 1)) + min;
 }
 ```
-
-
-***
 
 ### Limitaciones
 
