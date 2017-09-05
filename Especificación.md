@@ -25,6 +25,8 @@ En js se traduce como:
 var numero1 = 1;
 ```
 
+
+
 **Variable**
 
 La definición es así:
@@ -42,6 +44,21 @@ var numero1 = 1;
 
 #### Funciones
 
+
+***
+
+### Asiganciones
+
+**Asignar valor a variable**
+
+La definición es así:
+```gingercode
+@numero1 = 5
+```
+En js se traduce como:
+```javascript
+numero1 = 5;
+```
 
 ***
 
