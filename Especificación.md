@@ -171,6 +171,55 @@ numero1 = 5;
 Una expresión consiste en la sucesión de operandos y operadores o un solo operando, o una llamada a procedimiento/función
 
 
+***
+
+### Utilidades
+
+**mostrar al usuario**
+
+Actual igual que un [console.log()](https://developer.mozilla.org/es/docs/Web/API/Console/log)
+
+```gingercode
+mostrar "hola mundo"
+```
+En js se traduce como:
+```javascript
+console.log("hola mundo");
+```
+
+**Prompt, solicitar información al usuario**
+
+Actual igual que un [prompt()](https://www.w3schools.com/jsref/met_win_prompt.asp)
+
+```gingercode
+pedir @nombre
+```
+En js se traduce como:
+```javascript
+var nombre = window.prompt('nombre');
+```
+
+
+**aleatorio, y otras extensiones...**
+
+GingerCode puede extenderse fácilmente con funciones precargadas que facilitan la comprensión tecnica y reducen la barrera de entrada a ejercicios más avanzados. Veamos el siguiente ejemplo...
+La definición es así:
+
+```gingercode
+definir @random_number = #aleatorio 100 y 10
+```
+En js se traduce como:
+```javascript
+var random_number = aleatorio(100,10);
+
+// Funciones precargadas
+function aleatorio(min,max){
+	min = Math.ceil(min);
+	max = Math.floor(max);
+	return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+```
+
 
 ***
 
