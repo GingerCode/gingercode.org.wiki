@@ -134,6 +134,58 @@ if(1 > 0){
 
 #### Bucles
 
+**for (repetir (contador))**
+
+La definición es así `repetir {expresion:int} [veces]\n `:
+```gingercode
+@contador = 0
+repetir 5
+	@contador = @contador + 1
+	mostrar @contador
+```
+En js se traduce como:
+```javascript
+contador = 0;
+for(var $=0;$<5;$++){
+	contador = contador + 1;
+	console.log(contador);
+}
+```
+
+**while (repetir si...)**
+
+La definición es así `repetir si {expresion}\n `:
+```gingercode
+@contador = 5
+repetir si @contador>0
+	@contador = @contador - 1
+	mostrar @contador
+```
+En js se traduce como:
+```javascript
+contador = 5;
+while(contador>0){
+	contador = contador - 1;
+	console.log(contador);
+}
+```
+
+**foreach (por cada)**
+
+La definición es así `por cada @value en @values\n`:
+```gingercode
+@lista = 1, 2 y 3
+por cada @cosa en @lista
+	mostrar @cosa
+```
+En js se traduce como:
+```javascript
+lista = [1, 2,3];
+for(cosa in lista){
+	console.log(cosa);
+}
+```
+	
 #### Funciones
 
 
