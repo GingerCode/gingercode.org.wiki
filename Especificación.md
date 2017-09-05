@@ -6,7 +6,31 @@
 - **[Wiki](https://github.com/GingerCode/gingercode.org/wiki/Especificación)**
 - **[Open Discussions](https://github.com/GingerCode/gingercode.org/issues?q=label%3Aespecificacion)**
 
-## Definición
+## El pseudolenguaje en detalle
+
+### Sentencias
+
+#### Definición
+
+#### Condicionales
+
+#### Bucles
+
+#### Funciones
+
+### Operadores
+
+#### Lógicos
+
+#### Matemáticos
+
+### Rutina de expresiones
+
+- **Operandos:** Una variable, una propiedad, un numero o un string (@aZ|@aZ@aZ|-?0-9|""|'') 
+- **Operadores:** Todos los lógicos y matemáticos
+
+Una expresión consiste en la sucesión de operandos y operadores o un solo operando, o una llamada a procedimiento/función
+
 
 ```gingercode
 Las sentencias pueden ser:
@@ -41,8 +65,4 @@ Operadores:
 		/   | dividido  | dividido entre
 		%   | resto     | resto entre
 
-Rutina de expresiones:
-	Operandos: Una variable, una propiedad, un numero o un string (@aZ|@aZ@aZ|-?0-9|""|'') 
-	Operadores: Todos los logicos y matematicos
-	Una expresion consiste en la sucesion de operandos y operadores o un solo operando, o una llamada a procedimiento/funcion
 ```
