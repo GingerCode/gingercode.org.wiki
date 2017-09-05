@@ -8,7 +8,14 @@
 
 ## El pseudolenguaje en detalle
 
-***
+### Comentarios
+
+Los comentarios solo pueden ser en una línea y se traducen literalmente
+
+```gingercode
+// Esto es un comentario
+// Esto es otro comentario distinto
+```
 
 ### Sentencias
 
@@ -116,6 +123,7 @@ Una expresión consiste en la sucesión de operandos y operadores o un solo oper
 
 1. No puede definirse variables vacías `definir @algo` o equivalentes `null` (`definir @algo = null`), `undefined` (`definir @algo = undefined`), etc...
 2. Solo pueden usarse comillas dobles y simples para trabajar con cadenas de texto, [Template Strings](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/template_strings) no esta soportado.
+3. Solo se soportan los comentarios de este tipo (`//`), no se soporta ningún otro tipo (`#`) o multilinea (`/* */`)
 
 
 ```gingercode
