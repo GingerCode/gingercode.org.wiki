@@ -236,12 +236,6 @@ console.log(multiplicar(2,2));
 console.log(multiplicar(10,10));
 ```
 
-
-
-	[procedimiento] #multiplicar [@uno [(y|,) @dos]]\n                       // definición de funcion, inicia un bloque
-	#multiplicar [{expresion} [(y|,) {expresion}]]                           // llamada a funcion (es valida como expresion pero no combinable)
-
-
 ### Asiganciones
 
 **Asignar valor a variable**
@@ -260,7 +254,75 @@ numero1 = 5;
 
 #### Lógicos
 
+Todos los operadores lógicos pueden ir en su forma simbólica como en lenguaje natural, todos siguen la misma regla:
+
+La definición es así ``:
+```gingercode
+definir @numero1 = 1
+definir @numero2 = 2
+// igual que..
+@condicion = @numero1 == @numero2
+@condicion = @numero1 === @numero2
+@condicion = @numero1 es igual que @numero2
+@condicion = @numero1 igual que @numero2
+@condicion = @numero1 igual @numero2
+// Mayor que..
+@condicion = @numero1 > @numero2
+@condicion = @numero1 es mayor que @numero2
+@condicion = @numero1 mayor que @numero2
+@condicion = @numero1 mayor @numero2
+// Mayor o igual que...
+@condicion = @numero1 >= @numero2
+@condicion = @numero1 es mayor o igual que @numero2
+@condicion = @numero1 mayor o igual que @numero2
+@condicion = @numero1 mayor o igual @numero2
+// Menor que...
+@condicion = @numero1 < @numero2
+@condicion = @numero1 es menor que @numero2
+@condicion = @numero1 menor que @numero2
+@condicion = @numero1 menor @numero2
+// Menor o igual que...
+@condicion = @numero1 <= @numero2
+@condicion = @numero1 es menor o igual que @numero2
+@condicion = @numero1 menor o igual que @numero2
+@condicion = @numero1 menor o igual @numero2
+```
+En js se traduce como:
+```javascript
+var numero1 = 1;
+var numero2 = 2;
+// igual que..
+condicion = numero1 == numero2;
+condicion = numero1 === numero2;
+condicion = numero1 == numero2;
+condicion = numero1 == numero2;
+condicion = numero1 == numero2;
+// Mayor que..
+condicion = numero1 > numero2;
+condicion = numero1 > numero2;
+condicion = numero1 > numero2;
+condicion = numero1 > numero2;
+// Mayor o igual que...
+condicion = numero1 >= numero2;
+condicion = numero1 >= numero2;
+condicion = numero1 >= numero2;
+condicion = numero1 >= numero2;
+// Menor que...
+condicion = numero1 < numero2;
+condicion = numero1 < numero2;
+condicion = numero1 < numero2;
+condicion = numero1 < numero2;
+// Menor o igual que...
+condicion = numero1 <= numero2;
+condicion = numero1 <= numero2;
+condicion = numero1 <= numero2;
+condicion = numero1 <= numero2;
+```
+
+
 #### Matemáticos
+
+Los operadores matemáticos se usaran preferentemente en su forma simbólica, pero podrán ser:
 
 
 
