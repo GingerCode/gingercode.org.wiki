@@ -14,7 +14,7 @@
 
 #### Definición
 
-**Variable**
+**Variables**
 
 La definición es así:
 ```gingercode
@@ -27,15 +27,45 @@ var numero1 = 1;
 
 
 
-**Variable**
+**Tipos de variables**
 
-La definición es así:
+- Numéricas:
 ```gingercode
-definir @numero1 = 1
+definir @numero = 1
 ```
+- Texto:
+```gingercode
+definir @texto = "Hola mundo"
+definir @otro_texto = 'Hola de nuevo'
+```
+- Listas/array/tuplas:
+```gingercode
+definir @lista = 1 y 2 y 3
+definir @otra_lista = 1,2,3
+```
+
+- Diccionario/objetos/estructuras:
+```gingercode
+@lista_de_tags = "azul","verde","rojo"
+@trabajador
+	@nombre = "Yo mismo"
+	@id = 123456
+	@tags = @lista_de_tags
+```
+
 En js se traduce como:
 ```javascript
-var numero1 = 1;
+var numero = 1;
+var texto = "Hola mundo";
+var otro_texto = 'Hola de nuevo';
+var lista = [1,2,3];
+var otra_lista = [1,2,3];
+lista_de_tags = ["azul","verde","rojo"];
+trabajador = {
+	nombre : "Yo mismo",
+	id : 123456,
+	tags : lista_de_tags
+};
 ```
 
 #### Condicionales
@@ -85,6 +115,7 @@ Una expresión consiste en la sucesión de operandos y operadores o un solo oper
 ### Limitaciones
 
 1. No puede definirse variables vacías `definir @algo` o equivalentes `null` (`definir @algo = null`), `undefined` (`definir @algo = undefined`), etc...
+2. Solo pueden usarse comillas dobles y simples para trabajar con cadenas de texto, [Template Strings](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/template_strings) no esta soportado.
 
 
 ```gingercode
