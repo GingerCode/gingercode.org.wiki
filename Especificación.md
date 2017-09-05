@@ -186,7 +186,60 @@ for(cosa in lista){
 }
 ```
 	
-#### Funciones
+#### Funciones/Procedimientos
+
+**Definir funciones**
+
+La definición es así `[procedimiento] #multiplicar [@uno [(y|,) @dos]]\`:
+```gingercode
+procedimiento #saludar @nombre
+	mostrar "Hola, " +  @nombre
+```
+En js se traduce como:
+```javascript
+function saludar( nombre){
+	console.log("Hola, " +  nombre);
+}
+```
+
+**Retorno**
+
+La definición es así:
+```gingercode
+procedimiento #multiplicar @A y @B
+	devolver @A multiplicado por @B
+```
+En js se traduce como:
+```javascript
+function multiplicar( A,B){
+	return A * B;
+}
+```
+
+**Usar funciones**
+
+La definición es así `#multiplicar [{expresion} [(y|,) {expresion}]]`:
+```gingercode
+procedimiento #multiplicar @A y @B
+	devolver @A multiplicado por @B
+
+mostrar #multiplicar 2 y 2
+mostrar #multiplicar 10 y 10
+```
+En js se traduce como:
+```javascript
+function multiplicar( A,B){
+	return A * B;
+}
+
+console.log(multiplicar(2,2));
+console.log(multiplicar(10,10));
+```
+
+
+
+	[procedimiento] #multiplicar [@uno [(y|,) @dos]]\n                       // definición de funcion, inicia un bloque
+	#multiplicar [{expresion} [(y|,) {expresion}]]                           // llamada a funcion (es valida como expresion pero no combinable)
 
 
 ### Asiganciones
