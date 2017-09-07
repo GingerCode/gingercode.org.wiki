@@ -321,17 +321,17 @@ condicion = numero1 <= numero2;
 
 La lista de sinónimos actual para los operadores lógicos es:
 
-"||", "OR", "O"
-"&&", "AND", "Y"
+ - "||", "OR", "O"
+ - "&&", "AND", "Y"
 
-">=", "es mayor o igual que", "mayor o igual que", "mayor o igual"
-"<=", "es menor o igual que", "menor o igual que", "menor o igual"
-">", "es mayor que", "mayor que", "mayor"
-"<", "es menor que", "menor que", "menor"
-"!=", "es distinto que", "distinto que", "distinto"
-"!==", "no es"
-"==", "es igual que", "igual que", "igual"
-"===", "es", "identico"
+ - ">=", "es mayor o igual que", "mayor o igual que", "mayor o igual"
+ - "<=", "es menor o igual que", "menor o igual que", "menor o igual"
+ - ">", "es mayor que", "mayor que", "mayor"
+ - "<", "es menor que", "menor que", "menor"
+ - "!=", "es distinto que", "distinto que", "distinto"
+ - "!==", "no es"
+ - "==", "es igual que", "igual que", "igual"
+ - "===", "es", "identico"
 
 > Buscamos sugerencias de nuevos sinónimos para hacer Ginger más sencillo a la lectura y adaptable a diferentes niveles de abreviatura
 
@@ -392,11 +392,11 @@ resultado = numero1 % numero2;
 
 La lista actual de operadores matemáticos es:
 
-resta: "-", "menos"
-suma: "+", "mas", "sumar", "sumado"
-multiplicación: "*", "multiplicado por", "multiplicado", "por"
-división: "/", "dividido entre", "dividido"
-resto: "%", "resto entre", "resto"
+ - resta: "-", "menos"
+ - suma: "+", "mas", "sumar", "sumado"
+ - multiplicación: "*", "multiplicado por", "multiplicado", "por"
+ - división: "/", "dividido entre", "dividido"
+ - resto: "%", "resto entre", "resto"
 
 > Buscamos sugerencias de nuevos sinónimos para hacer Ginger más sencillo a la lectura y adaptable a diferentes niveles de abreviatura
 
